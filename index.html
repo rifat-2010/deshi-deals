@@ -3,22 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Deshi-Deals | Home</title>
-    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
+    <!-- tailwind and daisyui cdn -->
     <link
       href="https://cdn.jsdelivr.net/npm/daisyui@5"
       rel="stylesheet"
       type="text/css"
     />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Deshi-Deals</title>
+    <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon" />
   </head>
   <body>
     <header class="shadow py-3">
-      <div class="logo flex justify-center items-center gap-1">
-        <img src="./assets/logo.png" alt="" class="w-12" />
+      <div class="flex justify-center items-center gap-1">
+        <img src="assets/logo.png" alt="" class="w-12" />
         <div class="">
           <h2 class="text-pink-500 text-xl">
-            Deshi <span class="font-bold"> Deals</span>
+            Deshi <span class="font-bold">Deals</span>
           </h2>
           <p class="text-sm text-gray-500">Cheap Price , Best Quality</p>
         </div>
@@ -26,114 +27,254 @@
     </header>
 
     <main class="bg-gray-100">
-      <section id="banner"></section>
-
+      <section id="banner" class=""></section>
       <section
-        id="porducts-container"
+        id="products-container"
         class="w-11/12 mx-auto py-10 grid grid-cols-12 gap-8"
       >
-        <section id="product-box" class="col-span-9">
-          <div class="kitchen">
+        <section id="products-box" class="col-span-9">
+          <div class="">
             <h1 class="text-2xl font-bold mb-5">Kitchenware</h1>
-
-            <div class="kitchen-items grid grid-cols-3 gap-5">
-              <!-- product card 1  -->
-              <div id="card-1" class="card bg-base-100 shadow-sm">
-                <figure class="bg-gray-200 m-5 rounded-xl">
+            <div class="kitchen-items grid grid-cols-3">
+              <!-- product card 01 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
                   <img
-                    src="./assets/kitchen-1.png"
-                    alt="Shoes"
+                    src="assets/kitchen-1.png"
+                    alt="kitchen-1"
                     class="rounded-xl py-5"
                   />
                 </figure>
                 <div class="card-body items-center text-center">
-                  <h2 id="card-title-1" class="card-title">
-                    রান্না করার স্টিক
-                  </h2>
+                  <h2 id="card-title-1">K. Accessories</h2>
                   <p>⭐⭐⭐⭐</p>
                   <p class="text-gray-500">
-                    <span id="card-price-1">150.40</span> TK
+                    <span id="card-price-1">150.00</span> TK
                   </p>
-                </div>
-                <div class="m-5">
-                  <button
-                    id="cart-btn-1"
-                    class="btn bg-pink-500 text-white btn-block cart-btn"
-                  >
-                    Add to Cart
-                  </button>
+                  <div class="f">
+                    <button
+                      id="card-btn-01"
+                      class="btn bg-pink-500 block text-white"
+                    >
+                      Add to Cart
+                    </button>
+                  </div>
                 </div>
               </div>
-              <!-- product card 2  -->
+              <!-- product card 02 -->
               <div class="card bg-base-100 shadow-sm">
                 <figure class="bg-gray-200 m-5">
                   <img
-                    src="./assets/kitchen-2.png"
-                    alt="Shoes"
+                    src="assets/kitchen-2.png"
+                    alt="kitchen-2"
                     class="rounded-xl py-5"
                   />
                 </figure>
                 <div class="card-body items-center text-center">
-                  <h2 class="card-title">থালা বাটি</h2>
+                  <h2 class="card-title">K. Accessories</h2>
                   <p>⭐⭐⭐⭐</p>
-                  <p class="text-gray-500"><span>250.00</span> TK</p>
-                </div>
-                <div class="m-5">
-                  <button class="btn bg-pink-500 text-white btn-block cart-btn">
-                    Add to Cart
-                  </button>
+                  <p class="text-gray-500"><span>25.00</span> TK</p>
+                  <div class="f">
+                    <button class="btn bg-pink-500 block text-white">
+                      Add to Cart
+                    </button>
+                  </div>
                 </div>
               </div>
-              <!-- product card 3  -->
+              <!-- product card 03 -->
               <div class="card bg-base-100 shadow-sm">
                 <figure class="bg-gray-200 m-5">
                   <img
-                    src="./assets/kitchen-3.png"
-                    alt="Shoes"
+                    src="assets/kitchen-1.png"
+                    alt="kitchen-1"
                     class="rounded-xl py-5"
                   />
                 </figure>
                 <div class="card-body items-center text-center">
-                  <h2 class="card-title">স্টিলের হাড়ি</h2>
+                  <h2 class="card-title">Home Cooker</h2>
                   <p>⭐⭐⭐⭐</p>
-                  <p class="text-gray-500"><span>750.00</span> TK</p>
-                </div>
-                <div class="m-5">
-                  <button class="btn bg-pink-500 text-white btn-block cart-btn">
-                    Add to Cart
-                  </button>
+                  <p class="text-gray-500"><span>49.00</span> TK</p>
+                  <div class="f">
+                    <button class="btn bg-pink-500 block text-white">
+                      Add to Cart
+                    </button>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </section>
-
-        <aside id="cart-box" class="col-span-3">
-          <div class="bg-white p-5 rounded">
-            <h2 class="font-bold mb-5">Have a Cupon</h2>
+        <aside id="card-box" class="col-span-3">
+          <div class="bg-white p-5 rounded mb-5">
+            <h2 class="font-bold mb-2">Have a Cupon</h2>
             <div class="join">
               <input class="input join-item" placeholder="Email" />
-              <button class="btn join-item rounded-r-xl bg-pink-500 text-white">
+              <button
+                class="btn join-item rounded-r-full bg-pink-500 text-white"
+              >
                 Apply
               </button>
             </div>
           </div>
+
           <div class="cart-box bg-white mt-10 p-5">
             <h2 class="font-bold">Cart</h2>
-            <button class="btn" id="btn-clear">Clear</button>
             <div class="space-y-5" id="cart-container"></div>
-            <div class="">
-              <h2>Total Price: <span id="total-price">0</span> TK</h2>
-              <h2>Total Quantity: <span id="total-quantity">0</span> Items</h2>
-              <button class="btn bg-pink-500 text-white btn-block">
+            <div class="mt-20">
+              <h2 class="">Total price: <span id="total-price">0</span> TK</h2>
+              <h2 class="">Total Quantity: <span>Items</span> TK</h2>
+              <button class="btn bg-pink-500 block text-white">
                 Make Purchase
               </button>
             </div>
           </div>
         </aside>
       </section>
+      <section
+        id="products-container"
+        class="w-11/12 mx-auto py-10 grid grid-cols-12 gap-8"
+      >
+        <section id="products-box" class="col-span-9">
+          <div class="">
+            <h1 class="text-2xl font-bold mb-5">Sportswear</h1>
+            <div class="kitchen-items grid grid-cols-3">
+              <!-- product card 01 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="assets/kitchen-1.png"
+                    alt="kitchen-1"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <h2 class="card-title">K. Accessories</h2>
+                  <p>⭐⭐⭐⭐</p>
+                  <p class="text-gray-500"><span>150.00</span> TK</p>
+                  <div class="f">
+                    <button class="btn bg-pink-500 block text-white">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- product card 02 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="assets/kitchen-2.png"
+                    alt="kitchen-2"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <h2 class="card-title">K. Accessories</h2>
+                  <p>⭐⭐⭐⭐</p>
+                  <p class="text-gray-500"><span>25.00</span> TK</p>
+                  <div class="f">
+                    <button class="btn bg-pink-500 block text-white">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- product card 03 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="assets/kitchen-1.png"
+                    alt="kitchen-1"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <h2 class="card-title">Home Cooker</h2>
+                  <p>⭐⭐⭐⭐</p>
+                  <p class="text-gray-500"><span>49.00</span> TK</p>
+                  <div class="f">
+                    <button class="btn bg-pink-500 block text-white">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+      <section
+        id="products-container"
+        class="w-11/12 mx-auto py-10 grid grid-cols-12 gap-8"
+      >
+        <section id="products-box" class="col-span-9">
+          <div class="">
+            <h1 class="text-2xl font-bold mb-5">Furniture</h1>
+            <div class="kitchen-items grid grid-cols-3">
+              <!-- product card 01 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="assets/kitchen-1.png"
+                    alt="kitchen-1"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <h2 class="card-title">K. Accessories</h2>
+                  <p>⭐⭐⭐⭐</p>
+                  <p class="text-gray-500"><span>150.00</span> TK</p>
+                  <div class="f">
+                    <button class="btn bg-pink-500 block text-white">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- product card 02 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="assets/kitchen-2.png"
+                    alt="kitchen-2"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <h2 class="card-title">K. Accessories</h2>
+                  <p>⭐⭐⭐⭐</p>
+                  <p class="text-gray-500"><span>25.00</span> TK</p>
+                  <div class="f">
+                    <button class="btn bg-pink-500 block text-white">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- product card 03 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="assets/kitchen-1.png"
+                    alt="kitchen-1"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <h2 class="card-title">Home Cooker</h2>
+                  <p>⭐⭐⭐⭐</p>
+                  <p class="text-gray-500"><span>49.00</span> TK</p>
+                  <div class="f">
+                    <button class="btn bg-pink-500 block text-white">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
     </main>
-
-    <script src="./script/index.js"></script>
+    <script src="Index.js"></script>
   </body>
 </html>
