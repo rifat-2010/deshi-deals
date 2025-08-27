@@ -20,7 +20,7 @@ const cartContainer = getElement('cart-container');
 const newCart = document.createElement('div');
 
 newCart.innerHTML = 
-`                    <div class="bg-red-400">
+`                    <div class="">
                         <div class="bg-gray-200 rounded-xl flex justify-between">
                             <img src="assets/kitchen-1.png" alt="kitchen-1" class="w-10">
                             <div class="">
@@ -30,8 +30,19 @@ newCart.innerHTML =
                         </div>
                     </div>`
 
-                    cartContainer.appendChild = (newCart)
+                    cartContainer.appendChild(newCart)
                     console.log(newCart)
+                    
+const quantity = getElement('total-quantity').innerText;
+console.log(quantity)
+const currenQuantity = Number(quantity) + 1;
+getElement('total-quantity').innerText = currenQuantity;
+});
+document.getElementById('btn-clear').addEventListener('click', function(){
+    const cartContainer = getElement('cart-container');
+    cartContainer.innerHTML = '';
+    getElement('total-quantity').innerText = 0;
+    getElement('total-price').innerText = 0;
 })
 
 

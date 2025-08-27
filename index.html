@@ -94,7 +94,7 @@
                   <h2 class="card-title">Home Cooker</h2>
                   <p>⭐⭐⭐⭐</p>
                   <p class="text-gray-500"><span>49.00</span> TK</p>
-                  <div class="f">
+                  <div class="">
                     <button class="btn bg-pink-500 block text-white">
                       Add to Cart
                     </button>
@@ -117,12 +117,13 @@
             </div>
           </div>
 
-          <div class="cart-box bg-white mt-10 p-5">
+          <div class="cart-box bg-white mt-10 p-5 flex flex-col gap-2">
             <h2 class="font-bold">Cart</h2>
+            <button class="btn bg-pink-500 block text-white" id="btn-clear">Clear</button>
             <div class="space-y-5" id="cart-container"></div>
-            <div class="mt-20">
+            <div class="">
               <h2 class="">Total price: <span id="total-price">0</span> TK</h2>
-              <h2 class="">Total Quantity: <span>Items</span> TK</h2>
+              <h2 class="">Total Quantity: <span id="total-quantity">0</span> </h2>
               <button class="btn bg-pink-500 block text-white">
                 Make Purchase
               </button>
